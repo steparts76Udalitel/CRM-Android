@@ -1,6 +1,7 @@
 # PDRCRM — мобильная CRM для мастеров и самозанятых (Android)
 
 **PDRCRM** — автономное Android-приложение для ведения клиентской базы, записи по времени, финансового учёта с расчётом налога и рабочих напоминаний. Все данные хранятся локально на устройстве — приложение работает без интернета и платных облачных подписок.
+
 <img width="145" alt="image" src="https://github.com/user-attachments/assets/367b96c1-3a76-47aa-a23a-9b7ceafd01b8" />
 <img width="145" alt="image" src="https://github.com/user-attachments/assets/586b8a5c-be6f-4fac-a698-76f2339f35b6" />
 <img width="145" alt="image" src="https://github.com/user-attachments/assets/50327b05-8f1e-4be0-92dc-ade4d6227a94" />
