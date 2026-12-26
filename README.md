@@ -2,13 +2,13 @@
 
 **PDRCRM** — автономное Android-приложение для ведения клиентской базы, записи по времени, финансового учёта с расчётом налога и рабочих напоминаний. Все данные хранятся локально на устройстве — приложение работает без интернета и платных облачных подписок.
 
-<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/5fbc655a-7f7b-4ca7-852f-580666752e7a" />
+<img width="145" alt="image" src="https://github.com/user-attachments/assets/5fbc655a-7f7b-4ca7-852f-580666752e7a" />
 
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/586b8a5c-be6f-4fac-a698-76f2339f35b6" />
+<img width="145" alt="image" src="https://github.com/user-attachments/assets/586b8a5c-be6f-4fac-a698-76f2339f35b6" />
 
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/50327b05-8f1e-4be0-92dc-ade4d6227a94" />
+<img width="145"alt="image" src="https://github.com/user-attachments/assets/50327b05-8f1e-4be0-92dc-ade4d6227a94" />
 
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/63d3629f-4913-4bd0-b194-98b7c965a058" />
+<img width="145" alt="image" src="https://github.com/user-attachments/assets/63d3629f-4913-4bd0-b194-98b7c965a058" />
 
 
 ## Основные возможности
